@@ -19,11 +19,17 @@ The core philosophy is to embed the ethical principles of governance ("Dharma") 
    ```bash
    pip install -r requirements.txt
    ```
-3. Run the FastAPI server locally using Uvicorn:
+3. Run the FastAPI server locally using Uvicorn (in terminal 1):
    ```bash
    python -m uvicorn src.api.main:app --reload
    ```
    The API will be available at `http://127.0.0.1:8000`. You can check the auto-generated documentation at `http://127.0.0.1:8000/docs`.
+
+4. Run the Streamlit frontend dashboard (in terminal 2):
+   ```bash
+   streamlit run src/frontend/app.py
+   ```
+   The dashboard will be available at `http://localhost:8501`.
 
 ## Data Generation
 You can generate mock demographic data for testing the models:
