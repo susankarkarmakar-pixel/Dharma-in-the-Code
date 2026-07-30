@@ -13,7 +13,23 @@ The core philosophy is to embed the ethical principles of governance ("Dharma") 
 - **Automated Public Outreach:** Streamlining official communication between the administration and citizens.
 
 ## Getting Started
-(Instructions on how to clone the repository, install dependencies, and run the initial setup will be added here.)
+
+1. Clone the repository
+2. Install dependencies:
+   ```bash
+   pip install -r requirements.txt
+   ```
+3. Run the FastAPI server locally using Uvicorn:
+   ```bash
+   python -m uvicorn src.api.main:app --reload
+   ```
+   The API will be available at `http://127.0.0.1:8000`. You can check the auto-generated documentation at `http://127.0.0.1:8000/docs`.
+
+## Data Generation
+You can generate mock demographic data for testing the models:
+```bash
+python src/data/generate_mock_data.py
+```
 
 ## Contributing
 We welcome contributions from developers, data scientists, policy makers, and citizens. Please read our `CONTRIBUTING.md` before submitting a Pull Request.
