@@ -1,8 +1,11 @@
 import streamlit as st
 import requests
 
+import os
+
 # Constants
-API_URL = "http://127.0.0.1:8000/api/v1/evaluate-scheme"
+# Use environment variable for backend URL to easily switch between local and docker networks
+API_URL = os.getenv("API_URL", "http://127.0.0.1:8000/api/v1/evaluate-scheme")
 
 st.set_page_config(
     page_title="Dharma in the Code - Governance Dashboard",

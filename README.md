@@ -14,6 +14,19 @@ The core philosophy is to embed the ethical principles of governance ("Dharma") 
 
 ## Getting Started
 
+### Using Docker (Recommended)
+You can run the entire platform with a single command using Docker Compose:
+
+1. Clone the repository
+2. Start the services:
+   ```bash
+   docker compose up --build
+   ```
+The Streamlit dashboard will be available at `http://localhost:8501`.
+The FastAPI backend will be available at `http://localhost:8000`.
+
+### Running Locally
+
 1. Clone the repository
 2. Install dependencies:
    ```bash
@@ -30,6 +43,12 @@ The core philosophy is to embed the ethical principles of governance ("Dharma") 
    streamlit run src/frontend/app.py
    ```
    The dashboard will be available at `http://localhost:8501`.
+
+## Testing
+We enforce code reliability and ethical model verification using `pytest`.
+```bash
+pytest src/tests/
+```
 
 ## Data Generation
 You can generate mock demographic data for testing the models:
